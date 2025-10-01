@@ -2,7 +2,7 @@ API 문서는 [Swagger](https://ribuddy.kyeoungwoon.kr/docs) 에서 확인 가�
 
 ---
 
-기본적인 형식은 아래와 같습니다. 
+## 기본 형식 (JSON)
 
 ```json
 {
@@ -14,16 +14,16 @@ API 문서는 [Swagger](https://ribuddy.kyeoungwoon.kr/docs) 에서 확인 가�
 }
 ```
 
-### key별 설명
+### 필드 설명
 
-`isSuccess` (boolean) : API 요청의 성공 유무를 나타냅니다, 기본적으로 서버 내부에서 에러가 발생하지 않고 처리되었을 경우 `true`를 반환합니다.
-`code` (string) : HTTP Status Code와 별개로, Application 단에서 자체적으로 정한 코드를 반환합니다. 코드 목록은 [이 글 - WIP]() 을 참고해주세요.
-`message` (string) : 요청 처리 결과에 대한 간단한 요약을 제공합니다. 자세한 사항은 `result` 필드를 확인하세요.
-`error` (JSON object) : 요청에서 에러가 발생했을 경우 사유 등 ErrorPayload가 담겨 있습니다. 객체 내부 형식은 변경 가능성이 있습니다.
+`isSuccess` (boolean) : API 요청의 성공 유무를 나타냅니다, 기본적으로 서버 내부에서 에러가 발생하지 않고 처리되었을 경우 `true`를 반환합니다.  
+`code` (string) : HTTP Status Code와 별개로, Application 단에서 자체적으로 정한 코드를 반환합니다. 코드 목록은 [이 글 - WIP]() 을 참고해주세요.  
+`message` (string) : 요청 처리 결과에 대한 간단한 요약을 제공합니다. 자세한 사항은 `result` 필드를 확인하세요.  
+`error` (JSON object) : 요청에서 에러가 발생했을 경우 사유 등 ErrorPayload가 담겨 있습니다. 객체 내부 형식은 변경 가능성이 있습니다.  
 
 ---
 
-코드로 첨부하면, 아래와 같습니다.
+### Server ApiCommonResponse Class Code (참고용)
 
 ```ts
 export class ErrorPayload {
